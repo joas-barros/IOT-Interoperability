@@ -16,10 +16,10 @@
 // ------------------------------------------------------------
 //  GATEWAY CoAP 
 // ------------------------------------------------------------
-#define GATEWAY_IP        "10.139.22.112"  
+#define GATEWAY_IP        "10.24.248.112"  
  
-#define GATEWAY_PORT      5683              // porta padrão CoAP
-//#define GATEWAY_PORT  5684 // porta padrão CoAP sobre DTLS (seguro)
+//#define GATEWAY_PORT      5683              // porta padrão CoAP
+#define GATEWAY_PORT  5684 // porta padrão CoAP sobre DTLS (seguro)
 
 #if GATEWAY_PORT == 5684
   #define COAP_USE_DTLS 1
@@ -61,7 +61,7 @@
 #define BASE_LON          -37.32216460818565
 
 // Altitude alvo de missão (metros)
-#define MISSION_ALT_M     100.0f
+#define MISSION_ALT_M     50.0f
 
 // Raio máximo de deslocamento horizontal em missão (metros)
 #define MISSION_RADIUS_M  200.0f

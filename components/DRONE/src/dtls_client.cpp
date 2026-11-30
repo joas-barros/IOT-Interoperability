@@ -213,6 +213,11 @@ int DtlsClient::_mbedRecv(void* ctx, unsigned char* buf, size_t len) {
 
 int DtlsClient::_mbedRecvTimeout(void* ctx, unsigned char* buf,
                                    size_t len, uint32_t timeout) {
+
+    if (timeout == 0) {
+        return _mbedRecv(ctx, buf, len);
+    }
+    
     DtlsClient* self = static_cast<DtlsClient*>(ctx);
     uint32_t deadline = millis() + timeout;
 
