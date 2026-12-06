@@ -1,0 +1,9 @@
+[req]
+distinguished_name = req_distinguished_name
+prompt = no
+
+[req_distinguished_name]
+CN = mosquitto-broker
+
+[v3_req]
+subjectAltName = IP:10.162.237.112
